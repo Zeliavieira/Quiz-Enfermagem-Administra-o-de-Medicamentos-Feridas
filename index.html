@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Enfermagem — Administração de Medicamentos & Feridas</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+    body{max-width:920px;margin:28px auto;padding:18px;background:#f6f7fb;color:#111;border-radius:12px;box-shadow:0 8px 30px rgba(10,10,20,.06)}
+    h1{font-size:1.4rem;margin-bottom:4px}
+    p.lead{color:#444;margin-top:0}
+    section.card{background:#fff;padding:14px;border-radius:10px;margin:12px 0;box-shadow:0 2px 8px rgba(10,10,20,.04)}
+    .q{margin:12px 0;padding:8px;border-left:4px solid transparent}
+    .q.correct{border-left-color:#16a34a}
+    .q.wrong{border-left-color:#dc2626}
+    label{display:block;margin:6px 0;cursor:pointer}
+    .controls{display:flex;gap:8px;align-items:center;margin-top:12px}
+    button{background:#2563eb;color:#fff;border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+    button.secondary{background:#6b7280}
+    .result{padding:10px;margin-top:12px;border-radius:8px}
+    .result.good{background:#ecfdf5;color:#065f46}
+    .result.bad{background:#fff1f2;color:#7f1d1d}
+    small.note{color:#6b7280}
+    textarea{width:100%;min-height:80px;padding:8px;border-radius:6px;border:1px solid #d1d5db}
+    footer{font-size:.85rem;color:#6b7280;margin-top:18px;text-align:center}
+    @media(print){.controls,button,footer{display:none}} 
+  </style>
+</head>
+<body>
+  <h1><br> 
+    <br>FAVOR NÃO REPASSAR SEM AUTORIZAÇÃO.</h1> <br>
+    <h1>Quiz Enfermagem — Administração de Medicamentos & Feridas </h1> <br>
+   <div id="resultArea"></div>
+
+  </div>
+
+  <p class="lead">Responda as questões. Clique em <strong>Verificar respostas</strong> para corrigir as questões automaticamente. Algumas questões são discursivas e não serão pontuadas automaticamente.</p>
+
+  <form id="quiz">
+
+    <section class="card">
+      <h2>Administração de Medicamentos (objetivas)</h2>
+
+      <!-- Questions 1-10 -->
+      <div class="q" id="q1">
+        <p>1. Em relação aos 5 certos da administração de medicamentos, assinale a alternativa CORRETA:</p>
+        <label><input type="radio" name="q1" value="a"> a) Paciente, horário, via, quantidade e registro.</label>
+        <label><input type="radio" name="q1" value="b"> b) Paciente, medicamento, dosagem, via e horário.</label>
+        <label><input type="radio" name="q1" value="c"> c) Horário, dosagem, medicamento, registro e profissional.</label>
+        <label><input type="radio" name="q1" value="d"> d) Paciente, profissional, diluição, via e horário.</label>
+      </div>
+
+      <div class="q" id="q2">
+        <p>2. Qual das situações abaixo CONTRAINDICA a administração de medicamentos por via oral?</p>
+        <label><input type="radio" name="q2" value="a"> a) Paciente em jejum para cirurgia.</label>
+        <label><input type="radio" name="q2" value="b"> b) Paciente com função intestinal preservada.</label>
+        <label><input type="radio" name="q2" value="c"> c) Paciente em uso de sondas gástricas.</label>
+        <label><input type="radio" name="q2" value="d"> d) Paciente sem dificuldade de deglutição.</label>
+      </div>
+
+      <div class="q" id="q3">
+        <p>3. A via sublingual é indicada principalmente porque:</p>
+        <label><input type="radio" name="q3" value="a"> a) Permite aplicação de grandes volumes de líquido.</label>
+        <label><input type="radio" name="q3" value="b"> b) Garante absorção lenta e contínua.</label>
+        <label><input type="radio" name="q3" value="c"> c) Promove absorção rápida e em curto espaço de tempo.</label>
+        <label><input type="radio" name="q3" value="d"> d) É utilizada apenas em pediatria.</label>
+      </div>
+
+      <div class="q" id="q4">
+        <p>4. Sobre a via intradérmica, assinale a alternativa correta:</p>
+        <label><input type="radio" name="q4" value="a"> a) Permite administração de até 5 ml de medicamento.</label>
+        <label><input type="radio" name="q4" value="b"> b) É utilizada para vacinas como a BCG.</label>
+        <label><input type="radio" name="q4" value="c"> c) O ângulo de inserção da agulha é de 90°.</label>
+        <label><input type="radio" name="q4" value="d"> d) A formação de pápula indica erro técnico.</label>
+      </div>
+
+      <div class="q" id="q5">
+        <p>5. Qual é o volume máximo recomendado para aplicação via subcutânea (SC)?</p>
+        <label><input type="radio" name="q5" value="a"> a) 0,5 ml</label>
+        <label><input type="radio" name="q5" value="b"> b) 1,0 ml</label>
+        <label><input type="radio" name="q5" value="c"> c) 3,0 ml</label>
+        <label><input type="radio" name="q5" value="d"> d) 5,0 ml</label>
+      </div>
+
+      <div class="q" id="q6">
+        <p>6. Em relação à via intramuscular (IM), assinale a alternativa CORRETA:</p>
+        <label><input type="radio" name="q6" value="a"> a) O músculo deltóide é a 1ª escolha para aplicação em adultos.</label>
+        <label><input type="radio" name="q6" value="b"> b) No vasto lateral da coxa, pode-se administrar até 5 ml.</label>
+        <label><input type="radio" name="q6" value="c"> c) A via ventroglútea é contraindicada em todas as faixas etárias.</label>
+        <label><input type="radio" name="q6" value="d"> d) A aspiração não é necessária antes da aplicação.</label>
+      </div>
+
+      <div class="q" id="q7">
+        <p>7. O método em “Z” é indicado para:</p>
+        <label><input type="radio" name="q7" value="a"> a) Aplicação em veias de difícil acesso.</label>
+        <label><input type="radio" name="q7" value="b"> b) Administração de drogas irritativas, evitando extravasamento.</label>
+        <label><input type="radio" name="q7" value="c"> c) Injeções subcutâneas em pacientes idosos.</label>
+        <label><input type="radio" name="q7" value="d"> d) Infusão de soluções glicosadas.</label>
+      </div>
+
+      <div class="q" id="q8">
+        <p>8. Assinale a alternativa que corresponde a uma complicação associada à terapia endovenosa:</p>
+        <label><input type="radio" name="q8" value="a"> a) Obstrução por falta de fluxo.</label>
+        <label><input type="radio" name="q8" value="b"> b) Hipotensão arterial.</label>
+        <label><input type="radio" name="q8" value="c"> c) Hipotermia.</label>
+        <label><input type="radio" name="q8" value="d"> d) Alteração da glicemia.</label>
+      </div>
+
+      <div class="q" id="q9">
+        <p>9. Sobre os dispositivos intravenosos (Jelcos), marque a opção correta:</p>
+        <label><input type="radio" name="q9" value="a"> a) Jelco nº 16 é indicado para recém-nascidos.</label>
+        <label><input type="radio" name="q9" value="b"> b) Jelco nº 22 é adequado para idosos e veias frágeis.</label>
+        <label><input type="radio" name="q9" value="c"> c) Jelco nº 20 deve ser evitado em adolescentes.</label>
+        <label><input type="radio" name="q9" value="d"> d) Jelco nº 24 é utilizado apenas em grandes cirurgias.</label>
+      </div>
+
+      <div class="q" id="q10">
+        <p>10. A via endovenosa é considerada a principal escolha em emergências porque:</p>
+        <label><input type="radio" name="q10" value="a"> a) Permite absorção parcial e lenta.</label>
+        <label><input type="radio" name="q10" value="b"> b) É indolor e de baixo risco.</label>
+        <label><input type="radio" name="q10" value="c"> c) Garante biodisponibilidade imediata.</label>
+        <label><input type="radio" name="q10" value="d"> d) Não necessita de diluição.</label>
+      </div>
+
+    </section>
+
+    <section class="card">
+      <h2>Pegadinhas</h2>
+
+      <div class="q" id="p1">
+        <p>1. Sobre a administração de medicamentos via oral, marque a alternativa CORRETA:</p>
+        <label><input type="radio" name="p1" value="a"> a) É indicada para pacientes com náuseas e vômitos, pois a absorção é mais rápida.</label>
+        <label><input type="radio" name="p1" value="b"> b) É contraindicada em pacientes em jejum para cirurgia.</label>
+        <label><input type="radio" name="p1" value="c"> c) Requer técnica estéril para o preparo da medicação.</label>
+        <label><input type="radio" name="p1" value="d"> d) Sempre deve ser preferida em situações de emergência.</label>
+      </div>
+
+      <div class="q" id="p2">
+        <p>2. Na administração por via sublingual, o paciente deve:</p>
+        <label><input type="radio" name="p2" value="a"> a) Engolir rapidamente o comprimido para acelerar a absorção.</label>
+        <label><input type="radio" name="p2" value="b"> b) Colocar o medicamento sob a língua e ingerir líquidos para facilitar a dissolução.</label>
+        <label><input type="radio" name="p2" value="c"> c) Permanecer sem ingerir líquidos ou alimentos até completa absorção.</label>
+        <label><input type="radio" name="p2" value="d"> d) Manter o comprimido entre os dentes e a bochecha.</label>
+      </div>
+
+      <div class="q" id="p3">
+        <p>3. Sobre a via intramuscular (IM), assinale a alternativa INCORRETA:</p>
+        <label><input type="radio" name="p3" value="a"> a) O músculo vasto lateral da coxa é considerado seguro e pode receber até 5 ml.</label>
+        <label><input type="radio" name="p3" value="b"> b) O deltóide pode ser utilizado em adultos, suportando até 3 ml.</label>
+        <label><input type="radio" name="p3" value="c"> c) O dorso glúteo deve ser usado com cautela devido à proximidade com o nervo ciático.</label>
+        <label><input type="radio" name="p3" value="d"> d) O deltóide pode ser utilizado em crianças menores de 10 anos, desde que o volume seja baixo.</label>
+      </div>
+
+      <div class="q" id="p4">
+        <p>4. Em relação à punção venosa para administração EV, é correto afirmar que:</p>
+        <label><input type="radio" name="p4" value="a"> a) Sempre se deve iniciar pelas veias de maior calibre, próximas ao tronco.</label>
+        <label><input type="radio" name="p4" value="b"> b) O scalp deve ser trocado a cada 48 horas ou quando necessário.</label>
+        <label><input type="radio" name="p4" value="c"> c) O jelco nº 16 é indicado para recém-nascidos e bebês.</label>
+        <label><input type="radio" name="p4" value="d"> d) O bisel da agulha deve ser introduzido para baixo, em ângulo de 90°.</label>
+      </div>
+
+      <div class="q" id="p5">
+        <p>5. Sobre os "5 certos" da administração de medicamentos, identifique a alternativa que NÃO corresponde a um deles:</p>
+        <label><input type="radio" name="p5" value="a"> a) Paciente certo.</label>
+        <label><input type="radio" name="p5" value="b"> b) Medicação certa.</label>
+        <label><input type="radio" name="p5" value="c"> c) Técnica certa. (pegadinha)</label>
+        <label><input type="radio" name="p5" value="d"> d) Horário certo.</label>
+      </div>
+
+      <div class="q" id="p6">
+        <p>6. Na via subcutânea (SC), é INCORRETO afirmar que:</p>
+        <label><input type="radio" name="p6" value="a"> a) A absorção é lenta e contínua.</label>
+        <label><input type="radio" name="p6" value="b"> b) O volume administrado não deve exceder 1 ml.</label>
+        <label><input type="radio" name="p6" value="c"> c) É usada para aplicação de vacinas, anticoagulantes e insulina.</label>
+        <label><input type="radio" name="p6" value="d"> d) Pode ser utilizada para grandes volumes de antibióticos.</label>
+      </div>
+
+      <div class="q" id="p7">
+        <p>7. Na técnica de aplicação intradérmica (ID):</p>
+        <label><input type="radio" name="p7" value="a"> a) A agulha deve ser introduzida em ângulo de 15°, com bisel para cima.</label>
+        <label><input type="radio" name="p7" value="b"> b) O volume pode variar de 0,5 ml até 2 ml.</label>
+        <label><input type="radio" name="p7" value="c"> c) O local mais utilizado é o deltóide.</label>
+        <label><input type="radio" name="p7" value="d"> d) Não há necessidade de antissepsia do local.</label>
+      </div>
+
+      <div class="q" id="p8">
+        <p>8. A técnica em "Z" é utilizada para:</p>
+        <label><input type="radio" name="p8" value="a"> a) Evitar aspiração de ar durante aplicação EV.</label>
+        <label><input type="radio" name="p8" value="b"> b) Prevenir extravasamento de medicamentos irritativos em aplicações IM.</label>
+        <label><input type="radio" name="p8" value="c"> c) Reduzir a velocidade de absorção em aplicações subcutâneas.</label>
+        <label><input type="radio" name="p8" value="d"> d) Facilitar a punção em veias calibrosas.</label>
+      </div>
+
+    </section>
+
+    <section class="card">
+      <h2>Insulina (pegadinhas)</h2>
+
+      <div class="q" id="i1">
+        <p>1. Sobre o armazenamento da insulina, marque a alternativa INCORRETA:</p>
+        <label><input type="radio" name="i1" value="a"> a) A insulina nunca deve ser congelada, pois perde seu efeito.</label>
+        <label><input type="radio" name="i1" value="b"> b) A insulina em uso pode ser mantida em temperatura ambiente de até 30°C por 4 a 6 semanas.</label>
+        <label><input type="radio" name="i1" value="c"> c) A insulina lacrada deve ser mantida preferencialmente na porta da geladeira para facilitar o acesso.</label>
+        <label><input type="radio" name="i1" value="d"> d) A insulina aberta não deve ser armazenada próxima a fontes de calor.</label>
+      </div>
+
+      <div class="q" id="i2">
+        <p>2. Em relação ao preparo da insulina NPH antes da aplicação, é CORRETO afirmar:</p>
+        <label><input type="radio" name="i2" value="a"> a) O frasco deve ser agitado vigorosamente para misturar o conteúdo.</label>
+        <label><input type="radio" name="i2" value="b"> b) O frasco deve ser rolado suavemente entre as mãos cerca de 20 vezes.</label>
+        <label><input type="radio" name="i2" value="c"> c) O frasco deve ser aquecido próximo a fontes de calor para atingir a temperatura ideal.</label>
+        <label><input type="radio" name="i2" value="d"> d) O frasco deve ser mantido na posição invertida por 5 minutos.</label>
+      </div>
+
+      <div class="q" id="i3">
+        <p>3. Na mistura de insulina regular e NPH, a sequência correta de aspiração é:</p>
+        <label><input type="radio" name="i3" value="a"> a) Primeiro aspirar a insulina NPH e depois a insulina regular.</label>
+        <label><input type="radio" name="i3" value="b"> b) Primeiro aspirar a insulina regular e depois a insulina NPH.</label>
+        <label><input type="radio" name="i3" value="c"> c) A sequência não importa, desde que as duas fiquem na mesma seringa.</label>
+        <label><input type="radio" name="i3" value="d"> d) Sempre aspirar primeiro a insulina de aspecto leitoso.</label>
+      </div>
+
+      <div class="q" id="i4">
+        <p>4. Sobre os cuidados na aplicação da insulina, assinale a alternativa CORRETA:</p>
+        <label><input type="radio" name="i4" value="a"> a) O rodízio dos locais de aplicação evita lipohipertrofia e melhora a absorção da insulina.</label>
+        <label><input type="radio" name="i4" value="b"> b) O abdômen nunca deve ser utilizado para aplicação de insulina em gestantes.</label>
+        <label><input type="radio" name="i4" value="c"> c) A massagem após a aplicação deve ser realizada para acelerar a absorção.</label>
+        <label><input type="radio" name="i4" value="d"> d) O intervalo mínimo entre aplicações no mesmo ponto é de 7 dias.</label>
+      </div>
+
+      <div class="q" id="i5">
+        <p>5. Durante a administração de insulina, é INCORRETO afirmar que:</p>
+        <label><input type="radio" name="i5" value="a"> a) O local deve ser limpo com algodão embebido em álcool 70% e deixado secar.</label>
+        <label><input type="radio" name="i5" value="b"> b) Deve-se realizar prega cutânea para aplicação subcutânea, especialmente em crianças e magros.</label>
+        <label><input type="radio" name="i5" value="c"> c) A agulha deve ser retirada imediatamente após a aplicação, sem aguardar.</label>
+        <label><input type="radio" name="i5" value="d"> d) É necessário aguardar cerca de 10 segundos com a agulha na pele após injetar a insulina.</label>
+      </div>
+
+      <div class="q" id="i6">
+        <p>6. Sobre o transporte da insulina, marque a alternativa INCORRETA:</p>
+        <label><input type="radio" name="i6" value="a"> a) Deve ser transportada na bagagem de mão, protegida da luz solar.</label>
+        <label><input type="radio" name="i6" value="b"> b) Frascos lacrados devem ser transportados entre 2 e 8°C, em bolsas térmicas com gelo.</label>
+        <label><input type="radio" name="i6" value="c"> c) Pode ser transportada no porta-luvas do carro, desde que por período inferior a 1 hora.</label>
+        <label><input type="radio" name="i6" value="d"> d) O frasco não deve ter contato direto com o gelo durante o transporte.</label>
+      </div>
+
+      <div class="q" id="i7">
+        <p>7. Em relação à prática de atividade física e aplicação de insulina, assinale a alternativa CORRETA:</p>
+        <label><input type="radio" name="i7" value="a"> a) O exercício físico pode acelerar a absorção da insulina.</label>
+        <label><input type="radio" name="i7" value="b"> b) Para caminhar pela manhã, recomenda-se aplicar a insulina na coxa para maior eficácia.</label>
+        <label><input type="radio" name="i7" value="c"> c) O local da aplicação não influencia na absorção da insulina durante exercícios.</label>
+        <label><input type="radio" name="i7" value="d"> d) Atividade física não interfere na glicemia após a aplicação da insulina.</label>
+      </div>
+
+      <div class="q" id="i8">
+        <p>8. Sobre o descarte de seringas e agulhas utilizadas para insulina, é INCORRETO afirmar que:</p>
+        <label><input type="radio" name="i8" value="a"> a) Podem ser descartadas em lixo comum se protegidas com algodão.</label>
+        <label><input type="radio" name="i8" value="b"> b) Devem ser armazenadas em recipiente rígido, como garrafas de plástico.</label>
+        <label><input type="radio" name="i8" value="c"> c) O descarte deve ser realizado junto à equipe de saúde da unidade de referência.</label>
+        <label><input type="radio" name="i8" value="d"> d) O descarte correto previne acidentes e protege o meio ambiente.</label>
+      </div>
+
+    </section>
+
+    <section class="card">
+      <h2>Administração EV (concurso/estudo)</h2>
+
+      <div class="q" id="ev1">
+        <p>1. Qual é a principal característica da administração de medicamentos pela via endovenosa (EV)?</p>
+        <label><input type="radio" name="ev1" value="a"> a) Absorção lenta e gradual.</label>
+        <label><input type="radio" name="ev1" value="b"> b) Absorção intermediária, semelhante à via intramuscular.</label>
+        <label><input type="radio" name="ev1" value="c"> c) Efeito imediato, sem possibilidade de interrupção.</label>
+        <label><input type="radio" name="ev1" value="d"> d) Efeito retardado, indicado para terapias prolongadas.</label>
+      </div>
+
+      <div class="q" id="ev2">
+        <p>2. São indicações da via endovenosa, EXCETO:</p>
+        <label><input type="radio" name="ev2" value="a"> a) Situações de emergência que exigem resposta rápida.</label>
+        <label><input type="radio" name="ev2" value="b"> b) Pacientes com dificuldade de absorção oral.</label>
+        <label><input type="radio" name="ev2" value="c"> c) Administração de eletrólitos e nutrientes.</label>
+        <label><input type="radio" name="ev2" value="d"> d) Administração de suspensões oleosas.</label>
+      </div>
+
+      <div class="q" id="ev3">
+        <p>3. Qual das alternativas corresponde a um risco específico da via endovenosa?</p>
+        <label><input type="radio" name="ev3" value="a"> a) Dor no local de aplicação.</label>
+        <label><input type="radio" name="ev3" value="b"> b) Irritação gástrica.</label>
+        <label><input type="radio" name="ev3" value="c"> c) Reações adversas imediatas e risco de infecção.</label>
+        <label><input type="radio" name="ev3" value="d"> d) Absorção incompleta do fármaco.</label>
+      </div>
+
+      <div class="q">
+        <p>4. <em>Discursiva.</em> Explique a diferença entre administração contínua e administração intermitente de medicamentos endovenosos.</p>
+        <textarea name="ev4" placeholder="Escreva sua resposta..."></textarea>
+      </div>
+
+      <div class="q" id="ev5">
+        <p>5. A administração em bolus corresponde a:</p>
+        <label><input type="radio" name="ev5" value="a"> a) Infusão lenta e contínua por várias horas.</label>
+        <label><input type="radio" name="ev5" value="b"> b) Infusão de grande volume em até 2 horas.</label>
+        <label><input type="radio" name="ev5" value="c"> c) Infusão rápida de pequeno volume diretamente na veia.</label>
+        <label><input type="radio" name="ev5" value="d"> d) Infusão em microgotas de até 500 ml em 24 horas.</label>
+      </div>
+
+      <div class="q" id="ev6">
+        <p>6. Sobre os cuidados de enfermagem antes de administrar um medicamento EV, assinale a correta:</p>
+        <label><input type="radio" name="ev6" value="a"> a) A confirmação do refluxo sanguíneo pelo cateter indica que o acesso está pérvio.</label>
+        <label><input type="radio" name="ev6" value="b"> b) A ausência de refluxo sanguíneo é normal e não deve ser motivo de preocupação.</label>
+        <label><input type="radio" name="ev6" value="c"> c) Não é necessário observar possíveis reações adversas durante a infusão.</label>
+        <label><input type="radio" name="ev6" value="d"> d) O preparo do medicamento pode ser feito sem observar diluição e reconstituição.</label>
+      </div>
+
+      <div class="q">
+        <p>7. <em>Discursiva.</em> Cite três complicações possíveis da administração endovenosa.</p>
+        <textarea name="ev7" placeholder="Escreva sua resposta..."></textarea>
+      </div>
+
+      <div class="q" id="ev8">
+        <p>8. São critérios para seleção da veia a ser puncionada, EXCETO:</p>
+        <label><input type="radio" name="ev8" value="a"> a) Acessibilidade e condições da veia.</label>
+        <label><input type="radio" name="ev8" value="b"> b) Escolha do paciente.</label>
+        <label><input type="radio" name="ev8" value="c"> c) Finalidade da punção.</label>
+        <label><input type="radio" name="ev8" value="d"> d) Sempre optar pelas veias da face dorsal da mão em idosos e crianças.</label>
+      </div>
+
+      <div class="q" id="ev9">
+        <p>9. As veias mais utilizadas em punção venosa periférica são:</p>
+        <label><input type="radio" name="ev9" value="a"> a) Jugulares internas e subclávias.</label>
+        <label><input type="radio" name="ev9" value="b"> b) Cefálica, basílica e acessórias do antebraço.</label>
+        <label><input type="radio" name="ev9" value="c"> c) Safena magna no tornozelo.</label>
+        <label><input type="radio" name="ev9" value="d"> d) Epicranianas da cabeça.</label>
+      </div>
+
+      <div class="q">
+        <p>10. <em>Discursiva.</em> Explique por que a via endovenosa é considerada a mais perigosa de todas as vias de administração de medicamentos.</p>
+        <textarea name="ev10" placeholder="Escreva sua resposta..."></textarea>
+      </div>
+
+    </section>
+
+    <section class="card">
+      <h2>Feridas</h2>
+
+      <div class="q" id="f1">
+        <p>1. O que define uma ferida?</p>
+        <label><input type="radio" name="f1" value="a"> a) Qualquer dor na pele.</label>
+        <label><input type="radio" name="f1" value="b"> b) Interrupção da pele causada por trauma, cirurgia ou doença.</label>
+        <label><input type="radio" name="f1" value="c"> c) Apenas cortes profundos.</label>
+      </div>
+
+      <div class="q" id="f2">
+        <p>2. Quais critérios podem ser usados para classificar feridas?</p>
+        <label><input type="radio" name="f2" value="a"> a) Apenas tamanho.</label>
+        <label><input type="radio" name="f2" value="b"> b) Causa, tempo, profundidade, aspecto e presença de infecção.</label>
+        <label><input type="radio" name="f2" value="c"> c) Apenas se é traumática ou não.</label>
+      </div>
+
+      <div class="q" id="f3">
+        <p>3. Caracterize as feridas traumáticas:</p>
+        <label><input type="radio" name="f3" value="a"> a) Resultam apenas de queimaduras.</label>
+        <label><input type="radio" name="f3" value="b"> b) São causadas por agentes externos, como quedas ou acidentes.</label>
+        <label><input type="radio" name="f3" value="c"> c) São causadas por cirurgia.</label>
+      </div>
+
+      <div class="q" id="f4">
+        <p>4. Quantos estágios têm as úlceras por pressão?</p>
+        <label><input type="radio" name="f4" value="a"> a) 2 estágios.</label>
+        <label><input type="radio" name="f4" value="b"> b) 3 estágios.</label>
+        <label><input type="radio" name="f4" value="c"> c) 4 estágios.</label>
+      </div>
+
+      <div class="q" id="f5">
+        <p>5. Qual a diferença entre ferida aguda e crônica?</p>
+        <label><input type="radio" name="f5" value="a"> a) Ferida aguda cicatriza rápido, enquanto a crônica demora.</label>
+        <label><input type="radio" name="f5" value="b"> b) Ferida crônica cicatriza rápido, enquanto a aguda demora.</label>
+        <label><input type="radio" name="f5" value="c"> c) Ambas cicatrizam na mesma velocidade.</label>
+      </div>
+
+      <div class="q" id="f6">
+        <p>6. O que é esfacelo?</p>
+        <label><input type="radio" name="f6" value="a"> a) Tecido vivo e saudável.</label>
+        <label><input type="radio" name="f6" value="b"> b) Tecido amarelado ou esbranquiçado, mole, resultado da degradação celular.</label>
+        <label><input type="radio" name="f6" value="c"> c) Crosta seca e preta.</label>
+      </div>
+
+      <div class="q" id="f7">
+        <p>7. Quais são os tipos de necrose?</p>
+        <label><input type="radio" name="f7" value="a"> a) Apenas necrose seca.</label>
+        <label><input type="radio" name="f7" value="b"> b) Granulação e cicatrização.</label>
+        <label><input type="radio" name="f7" value="c"> c) Necrose úmida clara, necrose úmida escura e necrose seca.</label>
+      </div>
+
+    </section>
+
+    <div class="controls">
+      <button type="button" id="checkBtn">Verificar respostas</button>
+      <button type="button" id="resetBtn" class="secondary">Limpar</button>
+      <small class="note">Algumas questões são discursivas e não pontuadas automaticamente.</small>
+    </div>
+
+    <div id="output" aria-live="polite"></div>
+
+  </form>
+
+
+    © Zelia Vieira — Todos os direitos reservados. Feito com ❤️ — Use para estudo. Ao imprimir, o CSS ocultará controles. </footer>
+  </div>
+</footer>
+
+  <script>
+    // answer key (only auto-graded MCQs)
+    const answers = {
+      q1: 'b', q2: 'a', q3: 'c', q4: 'b', q5: 'b', q6: 'b', q7: 'b', q8: 'a', q9: 'b', q10: 'c',
+      p1: 'b', p2: 'c', p3: 'd', p4: 'b', p5: 'c', p6: 'd', p7: 'a', p8: 'b',
+      i1: 'c', i2: 'b', i3: 'b', i4: 'a', i5: 'c', i6: 'c', i7: 'a', i8: 'a',
+      ev1: 'c', ev2: 'd', ev3: 'c', ev5: 'c', ev6: 'a', ev8: 'd', ev9: 'b',
+      f1: 'b', f2: 'b', f3: 'b', f4: 'c', f5: 'a', f6: 'b', f7: 'c'
+    };
+
+    const explanations = {
+      q1: 'Os 5 certos: paciente, medicação, dose, via e horário.',
+      q2: 'Pacientes em jejum para cirurgia não devem receber via oral.',
+      q3: 'Via sublingual permite absorção rápida por via mucosa.',
+      q4: 'Intradérmica é utilizada para testes e vacinas como BCG.',
+      q5: 'Volume recomendado SC é geralmente até 1,0 ml.',
+      q6: 'Vasto lateral aceita volumes maiores (até 5 ml em situações específicas).',
+      q7: 'Técnica em Z ajuda a evitar extravasamento de medicamentos irritativos.',
+      q8: 'Uma complicação comum é obstrução/oclusão do acesso IV.',
+      q9: 'Jelco 22 é usado em veias frágeis/idosos.',
+      q10: 'EV garante biodisponibilidade imediata.',
+      // pegadinhas: brief hints
+      p1: 'Via oral é contraindicada em jejum para cirurgia.',
+      p2: 'Sublingual: não ingerir líquidos até a completa absorção.',
+      p3: 'A alternativa incorreta solicitada é a opção d (uso do deltóide em crianças pequenas).',
+      p4: 'Scalp (quando usado) deve ser trocado conforme protocolo (ex.: 48h ou quando indicado).',
+      p5: 'Técnica certa não é um dos "5 certos" formalmente listados.',
+      p6: 'Grandes volumes não são recomendados por via SC.',
+      p7: 'ID: ângulo de 15° com bisel para cima.',
+      p8: 'Z: previne extravasamento em IM para drogas irritativas.',
+      // insulin
+      i1: 'Manter lacrados na prateleira interna da geladeira é melhor; porta da geladeira tem variações de temperatura.',
+      i2: 'NPH deve ser rolado suavemente para homogeneizar.',
+      i3: 'Sequência: aspirar primeiro a insulina regular (clara) e depois a NPH (turbidez).',
+      i4: 'Rodízio evita lipohipertrofia.',
+      i5: 'Aguardar alguns segundos após a injeção ajuda a garantir a entrega total do fármaco.',
+      i6: 'Não é recomendado transportar insulina em locais quentes como porta-luvas.',
+      i7: 'Exercício pode acelerar absorção da insulina.',
+      i8: 'Descartar seringas em recipiente rígido; não no lixo comum.'
+    };
+
+    function getSelected(name){
+      const el = document.querySelector('input[name="'+name+'"]:checked');
+      return el ? el.value : null;
+    }
+
+    function markQuestion(id, ok){
+      const el = document.getElementById(id);
+      if(!el) return;
+      el.classList.remove('correct','wrong');
+      if(ok) el.classList.add('correct'); else el.classList.add('wrong');
+    }
+
+    document.getElementById('checkBtn').addEventListener('click', ()=>{
+      let total = 0, correct = 0;
+      // grade each auto question in answers
+      for(const key in answers){
+        total++;
+        const sel = getSelected(key);
+        const ok = sel === answers[key];
+        if(ok) correct++;
+        markQuestion(key, ok);
+      }
+      const score = Math.round((correct/total)*100);
+      const output = document.getElementById('output');
+      output.innerHTML = '';
+
+      const box = document.createElement('div');
+      box.className = 'result ' + (score>=70 ? 'good':'bad');
+      box.innerHTML = `<strong>Você acertou ${correct} de ${total} ( ${score}% )</strong><br><small>As questões discursivas não foram pontuadas automaticamente.</small>`;
+      output.appendChild(box);
+
+      // show short explanation list for incorrect
+      const details = document.createElement('div');
+      details.style.marginTop='10px';
+      for(const key in answers){
+        const sel = getSelected(key);
+        if(sel !== answers[key]){
+          const p = document.createElement('p');
+          p.style.margin='6px 0';
+          p.innerHTML = `<strong>${key.toUpperCase()}:</strong> sua resposta: <em>${sel ?? '—'}</em>. Correta: <em>${answers[key]}</em>. ${explanations[key] ? explanations[key] : ''}`;
+          details.appendChild(p);
+        }
+      }
+      if(details.children.length) output.appendChild(details);
+
+      // scroll to output (smooth)
+      output.scrollIntoView({behavior:'smooth'});
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', ()=>{
+      document.getElementById('quiz').reset();
+      document.querySelectorAll('.q').forEach(el=>{el.classList.remove('correct','wrong')});
+      document.getElementById('output').innerHTML='';
+    });
+  </script>
+</body>
+</html>
